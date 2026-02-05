@@ -43,6 +43,8 @@ function switchPlayer() {
   } else {
     activePlayer = 0;
   }
+  let paly = `palyer${activePlayer}`
+
   palyer0.classList.toggle("gamePlay");
   palyer1.classList.toggle("gamePlay");
 }

@@ -84,3 +84,8 @@ body {
   border: 2% solid black;
    border-radius: 0.5em;
 }
+
+.live{
+    transform: scale(1.1);
+    border: 2px solid rgb(255, 104, 3);
+}
